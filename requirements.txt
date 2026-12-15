@@ -1,0 +1,1 @@
+# Etap 1 korzysta wyłącznie z biblioteki standardowej Pythona.
